@@ -1,0 +1,112 @@
+{
+    "$schema": "https://raw.githubusercontent.com/geode-sdk/geode/main/mod.schema.json",
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "custom.startpos-switcher",
+    "name": "StartPos Switcher",
+    "version": "v1.0.0",
+    "developer": "Custom",
+    "description": "Switch between Start Positions in-game with customizable keybinds and an on-screen HUD for Geode v6.",
+    "settings": {
+        "general-title": {
+            "type": "title",
+            "name": "General"
+        },
+        "enabled": {
+            "type": "bool",
+            "name": "Enable StartPos Switcher",
+            "description": "Master toggle for StartPos switching and the on-screen indicator.",
+            "default": true
+        },
+        "include-zero-percent": {
+            "type": "bool",
+            "name": "Include 0% Start",
+            "description": "Include starting from 0% (index 0) when cycling through Start Positions.",
+            "default": true
+        },
+        "wrap-around": {
+            "type": "bool",
+            "name": "Wrap Around",
+            "description": "Loop from the last StartPos back to the first (and vice versa).",
+            "default": true
+        },
+        "clear-checkpoints-on-switch": {
+            "type": "bool",
+            "name": "Clear Practice Checkpoints on Switch",
+            "description": "Automatically remove placed practice checkpoints when switching Start Positions.",
+            "default": true
+        },
+        "restart-music": {
+            "type": "bool",
+            "name": "Resync Music on Switch",
+            "description": "Restart and resync level audio immediately after switching Start Positions.",
+            "default": true
+        },
+        "keybinds-title": {
+            "type": "title",
+            "name": "Keybinds"
+        },
+        "previous-startpos": {
+            "type": "keybind",
+            "name": "Previous StartPos",
+            "description": "Switch to the previous Start Position.",
+            "category": "gameplay",
+            "default": ["Q"]
+        },
+        "next-startpos": {
+            "type": "keybind",
+            "name": "Next StartPos",
+            "description": "Switch to the next Start Position.",
+            "category": "gameplay",
+            "default": ["E"]
+        },
+        "hud-title": {
+            "type": "title",
+            "name": "On-Screen Display"
+        },
+        "show-ui": {
+            "type": "bool",
+            "name": "Show StartPos Indicator",
+            "description": "Display the current StartPos index on screen in levels that contain Start Positions.",
+            "default": true
+        },
+        "show-buttons": {
+            "type": "bool",
+            "name": "Show Arrow Buttons",
+            "description": "Display clickable left/right arrows next to the StartPos counter.",
+            "default": true
+        },
+        "auto-fade": {
+            "type": "bool",
+            "name": "Auto-Fade Indicator",
+            "description": "Dim the indicator while playing and brighten it briefly whenever you switch Start Positions.",
+            "default": false
+        },
+        "ui-opacity": {
+            "type": "int",
+            "name": "Indicator Opacity",
+            "description": "Opacity of the StartPos indicator (10 to 255).",
+            "default": 180,
+            "min": 10,
+            "max": 255
+        },
+        "ui-scale": {
+            "type": "float",
+            "name": "Indicator Scale",
+            "description": "Scale of the StartPos indicator.",
+            "default": 0.65,
+            "min": 0.3,
+            "max": 1.5
+        },
+        "ui-y-offset": {
+            "type": "int",
+            "name": "Bottom Offset",
+            "description": "Distance of the StartPos indicator from the bottom of the screen.",
+            "default": 24,
+            "min": 10,
+            "max": 300
+        }
+    }
+}

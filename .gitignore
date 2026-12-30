@@ -1,0 +1,8 @@
+build/
+.vs/
+.vscode/
+.cache/
+*.geode
+*.user
+*.suo
+CMakeUserPresets.json
