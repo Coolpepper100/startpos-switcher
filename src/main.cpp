@@ -266,15 +266,16 @@ class $modify(StartPosPlayLayer, PlayLayer) {
             ? m_fields->startPositions[static_cast<std::size_t>(nextIndex - 1)]
             : nullptr;
 
-        this->m_startPosCheckpoint = nullptr;
-        this->setStartPosObject(target);
-        this->m_isTestMode = (target != nullptr);
-
         if (this->m_isPracticeMode && Mod::get()->getSettingValue<bool>("clear-checkpoints-on-switch")) {
             this->removeAllCheckpoints();
         }
 
-        this->resetLevel();
+        this->setActiveStartPosObject(target);
+        this->resetLevelFromStart();
+        this->updateVisibility(0.f);
+        this->updateCamera(0.f);
+        this->updateTestModeLabel();
+
         if (Mod::get()->getSettingValue<bool>("restart-music")) {
             this->startMusic();
         }
